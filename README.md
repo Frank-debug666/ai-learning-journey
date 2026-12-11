@@ -41,6 +41,8 @@ python examples/openai-compatible-api/basic_chat.py
 python examples/openai-compatible-api/stream_chat.py
 ```
 
+普通调用会在终端显示一段完整回复，流式调用会逐段打印。这里使用 Chat Completions，博客第 91 课计划用 Responses API 讲解环境变量和客户端配置。两者的请求字段和读取结果的方式有差异。[查看博客课程进度](https://bestsdz.xyz/ai-roadmap/?utm_source=github#future-route)
+
 ## 仓库原则
 
 - 只分享自己整理并有权公开的学习内容。
